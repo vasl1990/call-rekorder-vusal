@@ -15,7 +15,7 @@ jobs:
         with:
           gradle-version: 8.7
       - name: Unzip project
-        run: unzip -q CallRecorder.zip
+        run: unzip -q "CallRecorder (1).zip"
       - name: Build
         working-directory: CallRecorder
         run: gradle assembleDebug
